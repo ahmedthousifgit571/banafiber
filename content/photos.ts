@@ -10,6 +10,7 @@ export type Photo = { file: string; remote?: string; alt: string };
 
 export const photos = {
   wake: { file: "/photos/wake.jpg", remote: u("1585713181935-d5f622cc2415"), alt: "Container ship under way, seen from above" },
+  outbound: { file: "/photos/outbound.jpg", remote: u("1724597500306-a4cbb7d1324e", "&rect=0,464,4022,2078"), alt: "Container ship on bright blue water, seen from above" },
   ship: { file: "/photos/ship.jpg", remote: u("1613690399151-65ea69478674"), alt: "Loaded container ship with a tug alongside" },
   sunset: { file: "/photos/sunset.jpg", remote: u("1568347877321-f8935c7dc5a3"), alt: "Cargo ship heading out to open sea at sunset" },
   cranes: { file: "/photos/cranes.jpg", remote: u("1769144256207-bc4bb75b29db"), alt: "Containers being loaded at a quay" },

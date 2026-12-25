@@ -60,7 +60,7 @@ export const journey = {
 };
 
 export const trade = [
-  { id: "out", title: "Going out", photo: "wake" as PhotoId, text: "Coir, jute, cotton and woven goods, from Indian ports to mills and makers overseas.", items: ["Coir fibre and yarn", "Raw jute and hessian", "Cotton lint", "Mats and matting"] },
+  { id: "out", title: "Going out", photo: "outbound" as PhotoId, text: "Coir, jute, cotton and woven goods, from Indian ports to mills and makers overseas.", items: ["Coir fibre and yarn", "Raw jute and hessian", "Cotton lint", "Mats and matting"] },
   { id: "in", title: "Coming in", photo: "ship" as PhotoId, text: "Fibre that Indian mills need and cannot grow enough of at home.", items: ["Sisal from East Africa", "Long-staple cotton", "Flax and hemp tow", "Wood pulp for viscose"] },
 ];
 
