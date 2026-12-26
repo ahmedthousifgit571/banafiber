@@ -8,5 +8,6 @@ import { Ranges } from "@/components/Ranges";
 import { Routes } from "@/components/Routes";
 import { Industries } from "@/components/Industries";
 import { Services } from "@/components/Services";
+import { Tale } from "@/components/Tale";
 import { Trade } from "@/components/Trade";
-export default function Home() { return <><Hero /><About /><Fibres /><Journey /><Trade /><Products /><Ranges /><Services /><Routes /><Industries /><Quote /></>; }
+export default function Home() { return <><Tale /><Hero /><About /><Fibres /><Journey /><Trade /><Products /><Ranges /><Services /><Routes /><Industries /><Quote /></>; }
